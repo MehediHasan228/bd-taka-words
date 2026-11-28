@@ -14,7 +14,7 @@
     }
   },
   "bin": {
-    "bd-taka-words": "./bin/bd-taka-words.mjs"
+    "bd-taka-words": "bin/bd-taka-words.mjs"
   },
   "files": [
     "src",
