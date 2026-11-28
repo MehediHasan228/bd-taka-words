@@ -1,0 +1,61 @@
+{
+  "name": "bd-taka-words",
+  "version": "1.0.0",
+  "description": "Zero-dependency Bangladeshi Taka (BDT / ৳) Lakh-Crore formatter and Bangla/English number-to-words converter for cheques, NGOAB vouchers, VAT Mushak-6.3 invoices, and ERPs.",
+  "type": "module",
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "bin": {
+    "bd-taka-words": "./bin/bd-taka-words.mjs"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/bd-taka-words.test.mjs"
+  },
+  "keywords": [
+    "bangladesh",
+    "taka",
+    "bdt",
+    "bangla",
+    "bengali",
+    "number-to-words",
+    "lakh",
+    "crore",
+    "currency-formatter",
+    "erp",
+    "ngo-erp",
+    "mushak",
+    "cheque"
+  ],
+  "homepage": "https://topsystem.bd",
+  "author": {
+    "name": "Mehedi Hasan — Top System",
+    "email": "info@topsystem.bd",
+    "url": "https://topsystem.bd"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MehediHasan228/bd-taka-words.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MehediHasan228/bd-taka-words/issues",
+    "email": "info@topsystem.bd"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

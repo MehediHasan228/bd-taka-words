@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling>=1.21.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bd-taka-words"
+version = "1.0.0"
+description = "Zero-dependency Bangladeshi Taka (BDT / ৳) Lakh-Crore formatter and Bangla/English number-to-words converter for cheques, NGOAB vouchers, VAT Mushak-6.3 invoices, and ERPs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "Mehedi Hasan (Top System)", email = "info@topsystem.bd" }
+]
+keywords = [
+  "bangladesh",
+  "taka",
+  "bdt",
+  "bangla",
+  "bengali",
+  "number-to-words",
+  "lakh",
+  "crore",
+  "erp",
+  "ngo-erp",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "License :: OSI Approved :: MIT License",
+  "Natural Language :: Bengali",
+  "Natural Language :: English",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial :: Accounting",
+  "Topic :: Software Development :: Localization",
+  "Typing :: Typed",
+]
+
+[project.scripts]
+bd-taka-words = "bd_taka_words.cli:main"
+
+[project.urls]
+Homepage = "https://topsystem.bd"
+"Top NGO ERP" = "https://topsystem.bd/products/top-ngo-erp"
+"Case Studies" = "https://topsystem.bd/case-studies/sawab-ngo-erp"
+Repository = "https://github.com/MehediHasan228/bd-taka-words"
+Issues = "https://github.com/MehediHasan228/bd-taka-words/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python/src/bd_taka_words"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "python/src/bd_taka_words/**",
+  "python/tests/**",
+  "README.md",
+  "LICENSE",
+  "pyproject.toml",
+]
